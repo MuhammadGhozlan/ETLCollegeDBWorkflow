@@ -1,0 +1,12 @@
+﻿<?xml version="1.0"?>
+<DTS:ConnectionManager xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:ObjectName="University_Source-Source"
+  DTS:DTSID="{57895339-235A-4D2F-AFEB-C63E97EF1F68}"
+  DTS:CreationName="OLEDB">
+  <DTS:ObjectData>
+    <DTS:ConnectionManager
+      DTS:ConnectRetryCount="1"
+      DTS:ConnectRetryInterval="5"
+      DTS:ConnectionString="Data Source=MUHAMMAD\SQLEXPRESS;Initial Catalog=university_source;Provider=MSOLEDBSQL.1;Integrated Security=SSPI;Application Name=SSIS-Package-{57895339-235A-4D2F-AFEB-C63E97EF1F68}MUHAMMAD\SQLEXPRESS.university_source;Auto Translate=False;" />
+  </DTS:ObjectData>
+</DTS:ConnectionManager>
